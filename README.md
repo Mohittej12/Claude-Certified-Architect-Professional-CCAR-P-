@@ -20,3 +20,7 @@ The site is deployed from the `main` branch using GitHub Actions. Once the Pages
 `https://mohittej12.github.io/Claude-Certified-Architect-Professional-CCAR-P-/`
 
 This is an unofficial study aid. Verify exam details against the current official exam guide.
+
+## Attributes
+
+Prepared by Gowrabathuni Mohit Tej
